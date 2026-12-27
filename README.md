@@ -43,7 +43,7 @@ Full-stack developer and UI/UX designer in Korea. I build brand websites and too
 
 ## 기술
 
-| | |
+| 분야 | 쓰는 기술 |
 | --- | --- |
 | 프런트엔드 | TypeScript, React, Next.js, Tailwind CSS |
 | 서버 | Python, FastAPI, Node.js, Laravel, REST API, WebSocket |
