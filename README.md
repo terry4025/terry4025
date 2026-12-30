@@ -11,8 +11,8 @@ Full-stack developer and UI/UX designer in Korea. I build brand websites and too
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/terry4025/platform-api-demo"><img src="images/rulebook.jpg" alt="수수료 규칙과 정산서, 서버 기록이 보이는 Rulebook 화면"></a>
-      <br><b><a href="https://github.com/terry4025/platform-api-demo">Rulebook</a></b>
+      <a href="https://www.seyj.kr/projects/rulebook"><img src="images/rulebook.jpg" alt="수수료 규칙과 정산서, 서버 기록이 보이는 Rulebook 화면"></a>
+      <br><b><a href="https://www.seyj.kr/projects/rulebook">Rulebook</a></b>
       <br>수수료와 정산을 계산하는 마켓 운영 API 서버
       <br><sub>Python, FastAPI, SQLAlchemy, PostgreSQL, Docker</sub>
     </td>
